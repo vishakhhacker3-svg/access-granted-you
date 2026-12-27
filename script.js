@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", function () {
         yesButton.addEventListener("click", function () {
 
             choiceResponse.textContent =
-                "YAY! 💜 I'm really happy! Thank you for making my day special";
+                "YAY! 💜 I'm really happy! Thank you for making my day special. Plz dm in Insta";
 
             choiceResponse.style.opacity = "0";
 
@@ -197,7 +197,7 @@ document.addEventListener("DOMContentLoaded", function () {
         noButton.addEventListener("click", function () {
 
             choiceResponse.textContent =
-                "That's completely okay. 💙 Thank you for being honest. I respect your choice.";
+                "That's completely okay. 💙 Thank you for being honest. I respect your choice. Dm in Insta";
 
             choiceResponse.style.opacity = "0";
 
