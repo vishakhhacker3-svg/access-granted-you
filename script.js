@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", function () {
         yesButton.addEventListener("click", function () {
 
             choiceResponse.textContent =
-                "YAY! 💜 I'm really happy! Thank you for making this birthday special. 🎂";
+                "YAY! 💜 I'm really happy! Thank you for making my day special";
 
             choiceResponse.style.opacity = "0";
 
